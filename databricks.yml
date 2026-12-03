@@ -1,0 +1,24 @@
+
+bundle:
+  name: notebook_deployment
+
+sync:
+  include:
+    - src/**
+  exclude:
+    - src/test.py
+
+targets:
+
+  dev:
+    mode: development
+    default: true
+
+    workspace:
+      host: https://dbc-570cce96-0405.cloud.databricks.com
+
+  prod:
+    mode: production
+
+    workspace:
+      host: https://dbc-570cce96-0405.cloud.databricks.com
